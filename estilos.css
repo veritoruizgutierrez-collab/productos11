@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ffe5ec;
+    padding:20px;
+}
+
+header{
+    background:#d90429;
+    color:white;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    border-radius:10px;
+}
+
+header img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+}
+
+main{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:20px;
+}
+
+.formulario,
+.tabla{
+    background:#fff0f3;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 8px rgba(0,0,0,0.1);
+}
+
+.formulario h2,
+.tabla h2{
+    margin-bottom:15px;
+    color:#d90429;
+}
+
+.formulario form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input{
+    padding:10px;
+    border:1px solid #ff8fab;
+    border-radius:5px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#d90429;
+}
+
+.botones{
+    display:flex;
+    gap:10px;
+}
+
+button{
+    padding:10px;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+    color:white;
+    font-weight:bold;
+}
+
+#guardar{
+    background:#e63946;
+}
+
+#guardar:hover{
+    background:#c1121f;
+}
+
+#limpiar{
+    background:#ff4d6d;
+}
+
+#limpiar:hover{
+    background:#d6336c;
+}
+
+#buscar{
+    background:#ff758f;
+}
+
+#buscar:hover{
+    background:#e64980;
+}
+
+.buscar{
+    margin-top:15px;
+    display:flex;
+    gap:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#d90429;
+    color:white;
+}
+
+th,
+td{
+    border:1px solid #ffc2d1;
+    padding:10px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#fff5f7;
+}
+
+@media(max-width:768px){
+
+    main{
+        grid-template-columns:1fr;
+    }
+
+    .buscar,
+    .botones{
+        flex-direction:column;
+    }
+
+    table{
+        font-size:14px;
+    }
+}

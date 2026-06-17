@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario WebApp</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <img src="logopucca.png" alt="Logo Sistema">
+        <h1>Sistema de Inventario</h1>
+    </header>
+
+    <main>
+
+        <section class="formulario">
+            <h2>Registro de Productos</h2>
+
+            <form id="productoForm">
+
+                <input type="text" id="codigo" placeholder="Código del producto">
+
+                <input type="text" id="nombre" placeholder="Nombre del producto">
+
+                <input type="text" id="categoria" placeholder="Categoría">
+
+                <input type="number" id="precio" placeholder="Precio">
+
+                <input type="number" id="cantidad" placeholder="Cantidad disponible">
+
+                <div class="botones">
+                    <button type="button" id="guardar">Guardar</button>
+                    <button type="reset" id="limpiar">Limpiar</button>
+                </div>
+
+            </form>
+
+            <div class="buscar">
+                <input type="text" id="buscarCodigo" placeholder="Buscar por código">
+                <button type="button" id="buscar">Buscar</button>
+            </div>
+
+        </section>
+
+        <section class="tabla">
+            <h2>Productos Registrados</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaProductos">
+
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
